@@ -1,0 +1,170 @@
+/* Basic setup */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #222;
+  background: #f5f5f5;
+}
+/* Stop the media boxes from stretching to the same height */
+.media {
+  align-items: start;
+}
+
+/* Keep the video from getting too tall */
+.media video {
+  max-height: 300px;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #0055aa;
+}
+
+/* Header: flexbox */
+header {
+  background: #224466;
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+header a {
+  color: #fff;
+}
+
+/* Main + sidebar: grid */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+main,
+aside {
+  background: #fff;
+  padding: 1rem;
+  border: 1px solid #ccc;
+}
+
+section {
+  margin-bottom: 1.5rem;
+}
+
+figure {
+  margin: 0 0 1rem 0;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #555;
+}
+
+/* Course cards: flexbox */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  flex: 1 1 200px;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  background: #fafafa;
+}
+
+.card img {
+  margin-bottom: 0.5rem;
+}
+
+/* Media: grid */
+.media {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.media article {
+  border: 1px solid #ccc;
+  padding: 1rem;
+}
+
+/* Footer: grid */
+footer {
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+footer a {
+  color: #9cf;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .media {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Desktop: sidebar beside main content */
+@media (min-width: 900px) {
+  .layout {
+    grid-template-columns: 3fr 1fr;
+  }
+
+  /* Welcome section spans the full width */
+  main > section:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  body {
+    font-size: 0.95rem;
+  }
+
+  .card {
+    flex-basis: 100%;
+  }
+}

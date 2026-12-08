@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Icon of an atom">
+  <rect width="400" height="240" fill="#dcfce7"/>
+  <g fill="none" stroke="#15803d" stroke-width="6">
+    <ellipse cx="200" cy="120" rx="130" ry="50"/>
+    <ellipse cx="200" cy="120" rx="130" ry="50" transform="rotate(60 200 120)"/>
+    <ellipse cx="200" cy="120" rx="130" ry="50" transform="rotate(-60 200 120)"/>
+  </g>
+  <circle cx="200" cy="120" r="14" fill="#16a34a"/>
+  <text x="200" y="210" font-family="Arial,sans-serif" font-size="24" fill="#166534" text-anchor="middle">Science</text>
+</svg>
